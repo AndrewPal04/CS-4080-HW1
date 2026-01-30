@@ -1,0 +1,9 @@
+//Type comparison edge case
+print 123 == "123" // false
+
+//truthiness edge case
+print nil == false; // false
+
+// short circuit behavior
+false and print "Shouldn't print";
+true or print "Shouldn't print";
