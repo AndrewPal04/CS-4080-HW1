@@ -1,0 +1,12 @@
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Compiled files
+*.exe
+*.class
+
+# OS junk
+Thumbs.db
+.DS_Store
